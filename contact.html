@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baker &amp; Bites | Contact</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=3">
+<link rel="stylesheet" href="assets/css/bb-upgrade.css?v=1">
+<link rel="stylesheet" href="assets/css/bb-motion.css?v=1">
+<link rel="stylesheet" href="assets/css/bb-responsive.css?v=3">
+</head>
+<body>
+<div class="bbv-pagebg " aria-hidden="true"><video muted loop playsinline autoplay preload="metadata" poster="assets/videos/kitchen-bg-poster.jpg" data-play-visible><source src="assets/videos/kitchen-bg.mp4" type="video/mp4"></video></div>
+
+
+
+<header class="navbar">
+<a class="logo" href="index.html"><img class="brand-logo" src="assets/images/brand-logo.jpeg" alt="Baker and Bites logo"><span class="brand-wordmark">Baker <span>&amp;</span> Bites</span></a>
+<nav class="nav-links" aria-label="Main navigation"><a href="index.html" class="">Home</a>
+<div class="menu-dropdown"><a class="menu-trigger" href="cakes.html" aria-haspopup="true" aria-expanded="false">Menu <span class="menu-caret" aria-hidden="true">⌄</span></a><div class="menu-dropdown-content" role="menu">
+<a role="menuitem" href="cakes.html">Cakes</a><a role="menuitem" href="bread.html">Bread</a><a role="menuitem" href="cupcakes.html">Cupcakes</a><a role="menuitem" href="cookies.html">Cookies</a><a role="menuitem" href="donuts.html">Donuts</a><a role="menuitem" href="pastries.html">Pastries</a><a role="menuitem" href="namkeen.html">Nimko &amp; Namkeen</a><a role="menuitem" href="bakery-items.html">Bakery Items</a><a role="menuitem" href="coffee.html">Coffee</a></div></div>
+<a href="merch.html">Merchandise</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="feedback.html" class="">Reviews</a></nav>
+<div class="nav-tools"><button class="wishlist-nav" onclick="openWishlist()">♡ Saved (<span id="wishlist-count">0</span>)</button><button class="cart-button" onclick="openCart()">Cart (<span id="cart-count">0</span>)</button></div></header>
+<main>
+<section class="bbv-band" aria-label="Pastries on the bakery counter">
+<figure class="bbv-frame"><video muted loop playsinline autoplay preload="metadata" poster="assets/videos/pastry-counter-poster.jpg" data-play-visible aria-label="Pastries on the bakery counter"><source src="assets/videos/pastry-counter.mp4" type="video/mp4"></video></figure>
+<div class="bbv-copy"><h2>We would love to hear from you</h2><p>Questions, special orders or a cake idea? Send us a message and we will get back to you.</p><a class="bbv-link" href="#contact">Write to us <span>↓</span></a></div>
+</section>
+<section class="section feedback-section contact-redesign" id="contact">
+  <div class="section-heading">
+    <span class="section-eyebrow">WE'RE HERE FOR YOU</span>
+    <h2>Let's <span>Connect</span></h2>
+    <p>Questions, custom cake ideas or a little hello — we'd love to hear from you.</p>
+  </div>
+  <div class="feedback-wrap contact-wrap">
+    <div class="feedback-note contact-note">
+      <div class="feedback-heart"></div>
+      <h3>Every sweet conversation starts here.</h3>
+      <p>Reach out to us for orders, celebrations or anything you'd like to know. Our team will be happy to help.</p>
+      <div class="contact-details">
+        <p><strong>Visit us</strong><br>Karachi, Pakistan</p>
+        <p class="contact-call"><strong>Call us</strong><a class="call-link" href="tel:+923001234567">+92 300 1234567</a></p>
+        <p><strong>Email</strong><br>hello@bakerandbites.com</p>
+      </div>
+      <div class="hours-card">
+        <div class="hours-card-icon">◷</div>
+        <div class="hours-card-copy">
+          <span class="hours-eyebrow">COME SAY HELLO</span>
+          <strong>Opening Hours</strong>
+          <span>Monday – Sunday</span>
+        </div>
+        <div class="hours-time">10:00 AM <i>—</i> 10:00 PM</div>
+      </div>
+    </div>
+    <form class="feedback-form contact-form" onsubmit="sendContact(event)">
+      <h3>Send Us a Message</h3>
+      <label for="contact-name">Your name</label>
+      <input id="contact-name" placeholder="Enter your name" required type="text">
+      <label for="contact-email">Your email</label>
+      <input id="contact-email" placeholder="Enter your email" required type="email">
+      <label for="contact-subject">Subject</label>
+      <input id="contact-subject" placeholder="What can we help with?" required type="text">
+      <label for="contact-message">Your message</label>
+      <textarea id="contact-message" placeholder="Write your message here..." required></textarea>
+      <button class="submit-btn" type="submit">Send Message ♡</button>
+      <p class="feedback-status" id="contact-status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer><div class="footer-content">
+<div class="footer-column"><img class="footer-logo" src="assets/images/brand-logo.jpeg" alt="Baker and Bites logo"><h3>Baker &amp; Bites</h3><p>Baking happiness, one crumb at a time.<br>Freshly baked treats made with love.</p></div>
+<div class="footer-column"><h3>Quick Links</h3><a href="index.html">Home</a><a href="cakes.html">Menu</a><a href="merch.html">Merchandise Collection</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="feedback.html">Share Feedback</a></div>
+<div class="footer-column"><h3>Our Categories</h3><a href="cakes.html">Cakes</a><a href="bread.html">Bread</a><a href="coffee.html">Coffee</a><a href="cookies.html">Cookies</a><a href="pastries.html">Pastries</a><a href="namkeen.html">Nimko &amp; Namkeen</a><a href="bakery-items.html">Bakery Items</a></div>
+<div class="footer-column"><h3>Follow Our Sweet Moments</h3><p>Little treats, lovely moments. Follow us for bakery updates!</p><div class="social-links"><a class="social-icon facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.3V13h2.8v8z"/></svg></a><a class="social-icon instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.8" r="1" class="fill-dot"/></svg></a><a class="social-icon tiktok" href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.1a3.3 3.3 0 1 1-2.8-3.3V8a6.2 6.2 0 1 0 6.2 6.1V8.7a8.2 8.2 0 0 0 3.3.7V6.2A5 5 0 0 1 14 3z"/></svg></a></div></div>
+</div><div class="footer-bottom">© 2026 Baker &amp; Bites. All Rights Reserved.</div></footer>
+<div class="site-ticker"><div class="ticker-track"><span>Open daily · 10:00 AM – 10:00 PM</span><span>Home delivery available</span><span>Cash on Delivery</span><span>Freshly baked happiness, every day</span><span>Open daily · 10:00 AM – 10:00 PM</span><span>Home delivery available</span><span>Cash on Delivery</span><span>Made with love at Baker &amp; Bites</span></div></div>
+
+
+
+<div class="modal" id="quick-view-modal" onclick="if(event.target===this)closeQuickView()">
+<div class="modal-content">
+<div class="modal-header"><h2 id="quick-view-title">Sweet Treat</h2><button aria-label="Close" onclick="closeQuickView()">×</button></div>
+<img alt="Product preview" class="quick-view-image" id="quick-view-image" src=""/>
+<p id="quick-view-description"></p><p class="quick-view-price" id="quick-view-price"></p>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><button class="feature-btn" id="quick-view-add"> Add to Cart</button><button class="feature-btn" id="quick-view-wish" style="background:#fff0f5;color:#a63e60;border:1px solid #edbfd0"> Save Favourite</button></div>
+</div>
+</div>
+<div class="modal" id="cake-designer-modal" onclick="if(event.target===this)closeCakeDesigner()">
+<div class="modal-content">
+<div class="modal-header"><h2> Design Your Cake</h2><button aria-label="Close" onclick="closeCakeDesigner()">×</button></div>
+<p style="color:var(--muted);margin-bottom:18px">Tell us your sweet idea. Complete the details and submit your custom cake request.</p>
+<form id="cake-designer-form" onsubmit="submitCakeDesign(event)">
+<div class="designer-grid">
+<div><label for="design-name">Your Name</label><input id="design-name" placeholder="Full name" required=""/></div>
+<div><label for="design-phone">Phone Number</label><input id="design-phone" placeholder="03xx xxxxxxx" required="" type="tel"/></div>
+<div><label for="design-type">Occasion</label><select id="design-type"><option>Custom Cake</option><option>Birthday Surprise</option><option>Anniversary</option><option>Graduation</option><option>Other Celebration</option></select></div>
+<div><label for="design-flavour">Cake Flavour</label><select id="design-flavour"><option>Chocolate</option><option>Vanilla</option><option>Red Velvet</option><option>Strawberry</option><option>Black Forest</option><option>Oreo</option></select></div>
+<div><label for="design-size">Cake Size</label><select id="design-size"><option>1 lb</option><option>2 lb</option><option>3 lb</option><option>4 lb</option><option>Custom size</option></select></div>
+<div><label for="design-colour">Theme Colour</label><select id="design-colour"><option>Baby Pink &amp; Cream</option><option>Cherry Red &amp; White</option><option>Pastel Rainbow</option><option>Chocolate Brown</option><option>Blue &amp; White</option><option>Custom colours</option></select></div>
+<div class="full"><label for="design-message">Message on Cake</label><input id="design-message" placeholder="e.g. Happy Birthday Ayesha!"/></div>
+<div class="full"><label for="design-notes">Extra Details / Delivery Date</label><textarea id="design-notes" placeholder="Decoration idea, date, delivery notes..." rows="3"></textarea></div>
+</div>
+<button class="submit-btn" type="submit">Submit Cake Request </button>
+</form>
+</div>
+</div>
+<div class="cart-panel" id="wishlist-panel">
+<div class="cart-header"><h2> My Favourites</h2><button class="close-cart" onclick="closeWishlist()">×</button></div>
+<div id="wishlist-items"><p class="wishlist-empty">No favourites saved yet. Tap  on a treat you love!</p></div>
+</div>
+<div class="cart-panel" id="cart-panel">
+<div class="cart-header">
+<h2>Your Cart </h2>
+<button class="close-cart" onclick="closeCart()">×</button>
+</div>
+<div id="cart-items">
+<p>Your cart is empty.</p>
+</div>
+<div class="cart-total">
+<span>Total:</span>
+<span id="cart-total">Rs. 0</span>
+</div>
+<button class="submit-btn" onclick="openOrderModal()">
+        Proceed to Order
+    </button>
+</div>
+<div class="modal" id="order-modal">
+<div class="modal-content">
+<div class="modal-header">
+<h2>Order Details </h2>
+<button onclick="closeOrderModal()">×</button>
+</div>
+<form class="order-form" onsubmit="placeOrder(event)">
+<input id="customer-name" placeholder="Full Name" required="" type="text"/>
+<input id="customer-phone" placeholder="Phone Number" required="" type="tel"/>
+<input id="customer-address" placeholder="Complete Delivery Address" required="" type="text"/>
+<input id="customer-city" placeholder="City" required="" type="text"/>
+<label>Preferred Delivery Time</label>
+<select id="delivery-time" required="">
+<option value="">Select Delivery Time</option>
+<option>10 AM - 12 PM</option>
+<option>12 PM - 3 PM</option>
+<option>3 PM - 6 PM</option>
+<option>6 PM - 9 PM</option>
+</select>
+<label>Payment Method</label>
+<select id="payment-method" required="">
+<option value="">Select Payment Method</option>
+<option>Cash on Delivery</option>
+</select>
+<textarea id="order-instructions" placeholder="Additional Instructions (Optional)"></textarea>
+<button class="submit-btn" type="submit">
+                Place Order
+            </button>
+</form>
+</div>
+</div>
+<button aria-label="Back to top" class="back-to-top" id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
+<script src="assets/js/catalog.js?v=3"></script><script src="assets/js/app.js?v=3"></script>
+<script src="assets/js/scroll.js?v=3"></script>
+<script src="assets/js/bb-extras.js?v=3"></script>
+<script src="assets/js/bb-upgrade.js?v=1"></script>
+<script src="assets/js/bb-motion.js?v=1"></script>
+<script src="assets/js/bb-nav.js?v=1"></script>
+</body>
+</html>

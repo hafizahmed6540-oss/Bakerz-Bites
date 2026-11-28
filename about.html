@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baker &amp; Bites | About</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=3">
+<link rel="stylesheet" href="assets/css/bb-upgrade.css?v=1">
+<link rel="stylesheet" href="assets/css/bb-motion.css?v=1">
+<link rel="stylesheet" href="assets/css/bb-responsive.css?v=3">
+</head>
+<body>
+
+
+<header class="navbar">
+<a class="logo" href="index.html">
+    <img class="brand-logo" src="assets/images/brand-logo.jpeg" alt="Baker and Bites logo">
+    <span class="brand-wordmark">Baker <span>&amp;</span> Bites</span>
+</a>
+<nav class="nav-links" aria-label="Main navigation">
+    <a href="index.html" class="">Home</a>
+<div class="menu-dropdown">
+    <a class="menu-trigger" href="cakes.html" aria-haspopup="true" aria-expanded="false">Menu <span class="menu-caret" aria-hidden="true">⌄</span></a>
+    <div class="menu-dropdown-content" role="menu">
+<a role="menuitem" href="cakes.html">Cakes</a><a role="menuitem" href="bread.html">Bread</a><a role="menuitem" href="cupcakes.html">Cupcakes</a><a role="menuitem" href="cookies.html">Cookies</a><a role="menuitem" href="donuts.html">Donuts</a><a role="menuitem" href="pastries.html">Pastries</a><a role="menuitem" href="namkeen.html">Nimko &amp; Namkeen</a><a role="menuitem" href="bakery-items.html">Bakery Items</a><a role="menuitem" href="coffee.html">Coffee</a></div>
+</div>
+<a href="merch.html">Merchandise</a><a href="about.html">Our Story</a>
+<a href="contact.html">Contact</a>
+<a href="feedback.html" class="">Reviews</a>
+</nav>
+<div class="nav-tools"><button class="wishlist-nav" onclick="openWishlist()">♡ Saved (<span id="wishlist-count">0</span>)
+</button>
+    <button class="cart-button" onclick="openCart()">Cart (<span id="cart-count">0</span>)</button>
+</div>
+</header>
+<main class="about-page">
+<section class="section about-hero" id="about">
+    <div class="about-content">
+        <div class="about-video"><video muted loop playsinline autoplay preload="auto" poster="assets/videos/our-story-poster.jpg" data-play-visible aria-label="Pastries being made by hand"><source src="assets/videos/our-story.mp4" type="video/mp4"></video></div>
+        <div class="about-text">
+            <span class="story-eyebrow">A little about us</span>
+            <h1>Our Story: <span>The Little Moments That Make Life Sweeter</span></h1>
+            <p class="story-lead">Every beautiful memory has a flavor, and every special moment deserves something delicious.</p>
+            <p>At <strong>Baker &amp; Bites</strong>, our story began with a simple belief: happiness can be created through the little things. The comforting aroma of freshly baked bread, the sweetness of a perfectly crafted cake, and the joy of sharing delicious treats with the people we love — these are the moments that inspired us to create something special.</p>
+            <p>What started as a passion for baking grew into a dream of bringing people closer through taste, creativity, and quality. We wanted to create more than just a bakery. We imagined a place where every product carries warmth, every flavor creates a memory, and every customer feels like a part of our story.</p>
+            <a class="btn" href="contact.html">Get In Touch</a>
+        </div>
+    </div>
+</section>
+
+<section class="bbv-wide" aria-label="A day in our kitchen">
+<video muted loop playsinline preload="none" poster="assets/videos/hero-poster.jpg" data-play-visible aria-label="Strawberries, mixing, the oven and a fresh sponge in the Baker and Bites kitchen"><source src="assets/videos/hero-slow.mp4" type="video/mp4"></video>
+
+<div class="bbv-cap"><strong>A day in our kitchen</strong><p>Strawberries, flour, flame and a freshly baked sponge. The simple steps behind every order.</p></div>
+</section>
+
+<section class="section story-detail-section">
+    <div class="story-section-heading">
+        <span class="story-eyebrow">Made with heart</span>
+        <h2>A Passion Baked into <span>Every Creation</span></h2>
+        <p>For us, baking is an art made of patience, imagination, and care.</p>
+    </div>
+    <div class="story-detail-grid">
+        <article class="story-detail-card">
+            <div class="story-card-icon">✦</div>
+            <h3>Thoughtful Ingredients</h3>
+            <p>We believe a memorable treat starts with thoughtful choices. We focus on quality ingredients, freshness, and the little details that make every bite enjoyable.</p>
+        </article>
+        <article class="story-detail-card">
+            <div class="story-card-icon">♡</div>
+            <h3>Created with Passion</h3>
+            <p>From soft breads and celebration cakes to cookies, cupcakes, pastries, and sweet delights, every creation reflects our love for baking and presentation.</p>
+        </article>
+        <article class="story-detail-card">
+            <div class="story-card-icon">❀</div>
+            <h3>Made to Be Shared</h3>
+            <p>We don't believe in ordinary treats. We believe in creating something that makes you pause, take a bite, and smile — then share that happiness with someone.</p>
+        </article>
+    </div>
+</section>
+
+<section class="bbv-band bbv-flip" aria-label="Behind the scenes at Baker and Bites">
+<figure class="bbv-frame"><video muted loop playsinline autoplay preload="metadata" poster="assets/videos/story-poster.jpg" data-play-visible aria-label="Behind the scenes at Baker and Bites"><source src="assets/videos/story-video.mp4" type="video/mp4"></video></figure>
+<div class="bbv-copy"><h2>Baked fresh, made with love</h2><p>Every order starts the same way: fresh ingredients, careful hands and a little time. This is a moment from our day.</p><a class="bbv-link" href="cakes.html">Explore our menu <span>→</span></a></div>
+</section>
+<section class="section journey-section" id="our-journey">
+    <div class="story-section-heading">
+        <span class="story-eyebrow">From a simple dream to sweet moments</span>
+        <h2>Our <span>Journey</span></h2>
+        <p>Every meaningful journey begins with a little inspiration. This is the spirit behind Baker &amp; Bites.</p>
+    </div>
+    <div class="journey-timeline">
+        <article class="journey-step">
+            <span class="journey-number">01</span>
+            <div>
+                <h3>A Love for Baking</h3>
+                <p>It all begins with the joy of homemade goodness — the aroma of something fresh from the oven and the happiness a delicious treat can bring. That love became the heart of our idea.</p>
+            </div>
+        </article>
+        <article class="journey-step">
+            <span class="journey-number">02</span>
+            <div>
+                <h3>A Dream Takes Shape</h3>
+                <p>We imagined a bakery where taste, creativity, and care come together. A place for everyday cravings, thoughtful gifts, and treats that make celebrations feel even more special.</p>
+            </div>
+        </article>
+        <article class="journey-step">
+            <span class="journey-number">03</span>
+            <div>
+                <h3>Creating with Care</h3>
+                <p>Our story comes to life through a growing selection of cakes, breads, cupcakes, cookies, donuts, pastries, and coffee — with attention to flavor, freshness, and presentation.</p>
+            </div>
+        </article>
+        <article class="journey-step">
+            <span class="journey-number">04</span>
+            <div>
+                <h3>Growing with You</h3>
+                <p>Every visit, order, and shared recommendation becomes part of our journey. Your support inspires us to keep exploring ideas and making each experience sweeter.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="section celebration-section">
+    <div class="celebration-image">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJtR1sntfOmLD_Q4lsOW2wBWccIJTFuwblVfKnJpHE2w&s=10" alt="Beautiful celebration cake decorated with care">
+    </div>
+    <div class="celebration-copy">
+        <span class="story-eyebrow">For life's sweetest occasions</span>
+        <h2>More Than a Bakery, <span>A Part of Your Celebrations</span></h2>
+        <p>Life is made up of countless special moments, and we feel lucky to be a small part of them. A birthday cake that brings everyone together, a box of cookies shared with friends, a pastry enjoyed with your morning coffee, or a sweet surprise for someone special — these little experiences make life memorable.</p>
+        <p>At Baker &amp; Bites, we want our creations to become part of your celebrations, traditions, and everyday happiness. Whether it's a big milestone or a quiet moment just for you, there's always room for something delicious.</p>
+    </div>
+</section>
+
+<section class="section promise-section">
+    <div class="story-section-heading">
+        <span class="story-eyebrow">The promise behind every bite</span>
+        <h2>Our Promise of <span>Freshness &amp; Quality</span></h2>
+        <p>Your trust means everything to us. We aim to make every visit and every order a delightful experience.</p>
+    </div>
+    <div class="promise-list">
+        <div class="promise-item"><span>✓</span><p><strong>Freshness First</strong> — Delicious bakery creations prepared with care.</p></div>
+        <div class="promise-item"><span>✓</span><p><strong>Quality Ingredients</strong> — Thoughtful choices that support great taste.</p></div>
+        <div class="promise-item"><span>✓</span><p><strong>Made with Passion</strong> — Giving every product the attention it deserves.</p></div>
+        <div class="promise-item"><span>✓</span><p><strong>Creative Designs</strong> — Beautiful creations for your special occasions.</p></div>
+        <div class="promise-item"><span>✓</span><p><strong>Customer Happiness</strong> — Making every customer feel valued and appreciated.</p></div>
+    </div>
+</section>
+
+<section class="section vision-section">
+    <div class="vision-inner">
+        <span class="story-eyebrow">The future we're baking</span>
+        <h2>Our <span>Vision</span></h2>
+        <p>Our vision is to become a bakery brand that people remember not only for its delicious products but also for the happiness and warmth it brings into their lives.</p>
+        <p>We dream of growing, creating new flavors, exploring fresh ideas, and continuing to make every bite an experience worth remembering. As we grow, we hope to keep the same heart at the center of everything: thoughtful baking, welcoming service, and sweet moments worth sharing.</p>
+    </div>
+</section>
+
+<section class="section story-ending">
+    <span class="story-eyebrow">Our sweetest ingredient is you</span>
+    <h2>The Sweetest Part of Our Story <span>Is You</span></h2>
+    <p>Baker &amp; Bites is not just about cakes, cookies, breads, and pastries. It's about the smiles behind every order, the memories created around every table, and the happiness hidden in life's simplest pleasures.</p>
+    <p>Thank you for being part of our journey. We look forward to making many more delicious memories with you.</p>
+    <strong class="brand-signoff">BAKER &amp; BITES</strong>
+    <p class="story-tagline">Where Every Bite Begins a Beautiful Memory.</p>
+    <p class="story-motto">Freshly Crafted. Lovingly Baked. Happily Shared.</p>
+    <a class="btn" href="cakes.html">Explore Our Menu</a>
+</section>
+</main>
+<footer><div class="footer-content">
+<div class="footer-column">
+    <img class="footer-logo" src="assets/images/brand-logo.jpeg" alt="Baker and Bites logo">
+    <h3>Baker &amp; Bites</h3>
+    <p>Baking happiness, one crumb at a time.
+        <br>Freshly baked treats made with love.</p>
+    </div>
+<div class="footer-column">
+    <h3>Quick Links</h3>
+    <a href="index.html">Home</a>
+    <a href="cakes.html">Menu</a><a href="merch.html">Merchandise Collection</a>
+    <a href="about.html">Our Story</a>
+    <a href="contact.html">Contact</a>
+    <a href="feedback.html">Share Feedback
+    </a>
+</div>
+<div class="footer-column">
+    <h3>Our Categories</h3>
+    <a href="cakes.html">Cakes</a>
+    <a href="bread.html">Bread</a>
+    <a href="coffee.html">Coffee</a>
+    <a href="cookies.html">Cookies</a>
+    <a href="pastries.html">Pastries</a>
+</div>
+<div class="footer-column">
+    <h3>Follow Our Sweet Moments</h3>
+    <p>Little treats, lovely moments. Follow us for bakery updates!</p>
+    <div class="social-links">
+        <a class="social-icon facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.3V13h2.8v8z"/>
+        </svg>
+    </a>
+    <a class="social-icon instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.8" r="1" class="fill-dot"/>
+        </svg>
+    </a>
+    <a class="social-icon tiktok" href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M14 3v11.1a3.3 3.3 0 1 1-2.8-3.3V8a6.2 6.2 0 1 0 6.2 6.1V8.7a8.2 8.2 0 0 0 3.3.7V6.2A5 5 0 0 1 14 3z"/>
+        </svg>
+    </a>
+</div>
+</div>
+</div>
+<div class="footer-bottom">© 2026 Baker &amp; Bites. All Rights Reserved.</div>
+</footer>
+<div class="site-ticker">
+    <div class="ticker-track"><span>Open daily · 10:00 AM – 10:00 PM</span><span>Home delivery available</span><span>Cash on Delivery</span><span>Freshly baked happiness, every day</span><span>Open daily · 10:00 AM – 10:00 PM</span><span>Home delivery available</span><span>Cash on Delivery</span><span>Made with love at Baker &amp; Bites</span></div>
+</div>
+<div class="modal" id="quick-view-modal" onclick="if(event.target===this)closeQuickView()">
+<div class="modal-content">
+<div class="modal-header">
+<h2 id="quick-view-title">Sweet Treat</h2>
+<button aria-label="Close" onclick="closeQuickView()">×</button>
+</div>
+<img alt="Product preview" class="quick-view-image" id="quick-view-image" src=""/>
+<p id="quick-view-description">
+</p>
+<p class="quick-view-price" id="quick-view-price">
+</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+    <button class="feature-btn" id="quick-view-add"> Add to Cart</button>
+    <button class="feature-btn" id="quick-view-wish" style="background:#fff0f5;color:#a63e60;border:1px solid #edbfd0"> Save Favourite
+    </button>
+</div>
+</div>
+</div>
+<div class="modal" id="cake-designer-modal" onclick="if(event.target===this)closeCakeDesigner()">
+<div class="modal-content">
+<div class="modal-header">
+    <h2> Design Your Cake</h2>
+    <button aria-label="Close" onclick="closeCakeDesigner()">×</button>
+</div>
+<p style="color:var(--muted);margin-bottom:18px">Tell us your sweet idea. Complete the details and submit your custom cake request.</p>
+<form id="cake-designer-form" onsubmit="submitCakeDesign(event)">
+<div class="designer-grid">
+<div>
+    <label for="design-name">Your Name</label>
+    <input id="design-name" placeholder="Full name" required=""/></div>
+<div>
+    <label for="design-phone">Phone Number</label>
+    <input id="design-phone" placeholder="03xx xxxxxxx" required="" type="tel"/>
+</div>
+<div>
+    <label for="design-type">Occasion</label>
+    <select id="design-type">
+        <option>Custom Cake</option>
+        <option>Birthday Surprise</option>
+        <option>Anniversary</option>
+        <option>Graduation</option>
+        <option>Other Celebration</option>
+    </select>
+</div>
+<div>
+    <label for="design-flavour">Cake Flavour</label>
+    <select id="design-flavour">
+        <option>Chocolate</option>
+        <option>Vanilla</option>
+        <option>Red Velvet</option>
+        <option>Strawberry</option>
+        <option>Black Forest</option>
+        <option>Oreo</option>
+    </select>
+    </div>
+<div>
+    <label for="design-size">Cake Size</label>
+    <select id="design-size">
+        <option>1 lb</option>
+        <option>2 lb</option>
+        <option>3 lb</option>
+        <option>4 lb</option>
+        <option>Custom size</option>
+    </select>
+</div>
+<div>
+    <label for="design-colour">Theme Colour</label>
+    <select id="design-colour">
+        <option>Baby Pink &amp; Cream</option>
+        <option>Cherry Red &amp; White</option>
+        <option>Pastel Rainbow</option>
+        <option>Chocolate Brown</option>
+        <option>Blue &amp; White</option>
+        <option>Custom colours</option>
+    </select>
+</div>
+<div class="full">
+    <label for="design-message">Message on Cake</label>
+    <input id="design-message" placeholder="e.g. Happy Birthday Ayesha!"/>
+</div>
+<div class="full">
+    <label for="design-notes">Extra Details / Delivery Date</label>
+    <textarea id="design-notes" placeholder="Decoration idea, date, delivery notes..." rows="3">
+    </textarea>
+</div>
+</div>
+<button class="submit-btn" type="submit">Submit Cake Request </button>
+</form>
+</div>
+</div>
+<div class="cart-panel" id="wishlist-panel">
+<div class="cart-header">
+    <h2> My Favourites</h2>
+    <button class="close-cart" onclick="closeWishlist()">×</button>
+</div>
+<div id="wishlist-items">
+    <p class="wishlist-empty">No favourites saved yet. Tap  on a treat you love!</p>
+</div>
+</div>
+<div class="cart-panel" id="cart-panel">
+<div class="cart-header">
+<h2>Your Cart </h2>
+<button class="close-cart" onclick="closeCart()">×</button>
+</div>
+<div id="cart-items">
+<p>Your cart is empty.</p>
+</div>
+<div class="cart-total">
+<span>Total:</span>
+<span id="cart-total">Rs. 0</span>
+</div>
+<button class="submit-btn" onclick="openOrderModal()">
+        Proceed to Order
+    </button>
+</div>
+<div class="modal" id="order-modal">
+<div class="modal-content">
+<div class="modal-header">
+<h2>Order Details </h2>
+<button onclick="closeOrderModal()">×</button>
+</div>
+<form class="order-form" onsubmit="placeOrder(event)">
+<input id="customer-name" placeholder="Full Name" required="" type="text"/>
+<input id="customer-phone" placeholder="Phone Number" required="" type="tel"/>
+<input id="customer-address" placeholder="Complete Delivery Address" required="" type="text"/>
+<input id="customer-city" placeholder="City" required="" type="text"/>
+<label>Preferred Delivery Time</label>
+<select id="delivery-time" required="">
+<option value="">Select Delivery Time</option>
+<option>10 AM - 12 PM</option>
+<option>12 PM - 3 PM</option>
+<option>3 PM - 6 PM</option>
+<option>6 PM - 9 PM</option>
+</select>
+<label>Payment Method</label>
+<select id="payment-method" required="">
+<option value="">Select Payment Method</option>
+<option>Cash on Delivery</option>
+</select>
+<textarea id="order-instructions" placeholder="Additional Instructions (Optional)"></textarea>
+<button class="submit-btn" type="submit">
+                Place Order
+            </button>
+</form>
+</div>
+</div>
+<button aria-label="Back to top" class="back-to-top" id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
+<script src="assets/js/catalog.js?v=3"></script>
+<script src="assets/js/app.js?v=3">    
+</script>
+<script src="assets/js/scroll.js?v=3"> 
+</script>
+<script src="assets/js/bb-extras.js?v=3"></script>
+<script src="assets/js/bb-upgrade.js?v=1"></script>
+<script src="assets/js/bb-motion.js?v=1"></script>
+<script src="assets/js/bb-nav.js?v=1"></script>
+</body>
+</html>

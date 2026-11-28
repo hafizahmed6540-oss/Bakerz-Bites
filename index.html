@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Freshly baked cakes, breads and sweet treats from Baker & Bites.">
+<title>Baker &amp; Bites | Freshly Baked Happiness</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=3">
+<link rel="stylesheet" href="assets/css/bb-upgrade.css?v=1">
+<link rel="stylesheet" href="assets/css/bb-motion.css?v=1">
+<link rel="stylesheet" href="assets/css/bb-responsive.css?v=3">
+</head>
+<body class="home-page bb-page-bg">
+<header class="navbar">
+<a class="logo" href="index.html"><img class="brand-logo" src="assets/images/brand-logo.jpeg" alt="Baker and Bites logo"><span class="brand-wordmark">Baker <span>&amp;</span> Bites</span></a>
+<nav class="nav-links" aria-label="Main navigation"><a href="index.html" class="active">Home</a>
+<div class="menu-dropdown"><a class="menu-trigger" href="cakes.html" aria-haspopup="true" aria-expanded="false">Menu <span class="menu-caret" aria-hidden="true">⌄</span></a><div class="menu-dropdown-content" role="menu">
+<a role="menuitem" href="cakes.html">Cakes</a><a role="menuitem" href="bread.html">Bread</a><a role="menuitem" href="cupcakes.html">Cupcakes</a><a role="menuitem" href="cookies.html">Cookies</a><a role="menuitem" href="donuts.html">Donuts</a><a role="menuitem" href="pastries.html">Pastries</a><a role="menuitem" href="namkeen.html">Nimko &amp; Namkeen</a><a role="menuitem" href="bakery-items.html">Bakery Items</a><a role="menuitem" href="coffee.html">Coffee</a></div></div>
+<a href="merch.html">Merchandise</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="feedback.html" class="">Reviews</a></nav>
+<div class="nav-tools"><button class="wishlist-nav" onclick="openWishlist()">♡ Saved (<span id="wishlist-count">0</span>)</button><button class="cart-button" onclick="openCart()">Cart (<span id="cart-count">0</span>)</button></div></header>
+
+<main>
+  <section class="home-hero home-hero-video-bg"><video class="home-background-video" poster="assets/videos/home-hero-poster.jpg" id="home-hero-video" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-label="Baker and Bites bakery video"><source src="assets/videos/home-hero.mp4" type="video/mp4"></video><div class="home-video-shade"></div>
+    <div class="hero-copy">
+      <div class="hero-kicker"><span></span> BAKED FRESH. MADE WITH LOVE.</div>
+      <h1>A little sweetness<br>goes a <em>long way.</em></h1>
+      <p>From celebration cakes to your everyday coffee break, find something lovely in every bite.</p>
+      <div class="hero-actions"><a class="home-primary-btn" href="cakes.html">Explore our menu <span>→</span></a><a class="home-text-link" href="about.html">Get to know us <span>↗</span></a></div>
+      <div class="hero-note"><div><strong>Fresh from our oven</strong><small>Thoughtfully made, happily shared.</small></div></div>
+    </div>
+    </section>
+
+  <section class="bbx-section" aria-labelledby="bbx-how-title">
+    <div class="bbx-head"><span class="bbx-eyebrow">SIMPLE &amp; SWEET</span><h2 id="bbx-how-title">How ordering <em>works.</em></h2><p>From your first craving to your doorstep in four easy steps.</p></div>
+    <div class="bbx-steps">
+      <div class="bbx-step" data-bbx-reveal><div class="bbx-step-num bb-img-num"><img src="assets/images/steps/step-1.svg" alt="Pick your treat" loading="lazy"></div><h3>Pick your treat</h3><p>Browse cakes, bread, cupcakes, cookies, donuts, pastries, namkeen, bakery items and coffee.</p></div>
+      <div class="bbx-step" data-bbx-reveal><div class="bbx-step-num bb-img-num"><img src="assets/images/steps/step-2.svg" alt="Add to cart" loading="lazy"></div><h3>Add to cart</h3><p>Save favourites with a tap and build your order at your own pace.</p></div>
+      <div class="bbx-step" data-bbx-reveal><div class="bbx-step-num bb-img-num"><img src="assets/images/steps/step-3.svg" alt="Choose a time" loading="lazy"></div><h3>Choose a time</h3><p>Pick a delivery slot that suits you and pay in cash on delivery.</p></div>
+      <div class="bbx-step" data-bbx-reveal><div class="bbx-step-num bb-img-num"><img src="assets/images/steps/step-4.svg" alt="Enjoy fresh" loading="lazy"></div><h3>Enjoy fresh</h3><p>Sit back while something lovely is on its way to you.</p></div>
+    </div>
+  </section>
+
+  <section class="bbx-section" aria-labelledby="bbx-cake-title">
+    <div class="bbx-cake" data-bbx-reveal>
+      <div>
+        <span class="bbx-eyebrow">MADE JUST FOR YOU</span>
+        <h2 id="bbx-cake-title">Dreaming of a <em>custom cake?</em></h2>
+        <p>Tell us the occasion, flavour, size and colours, and add a little message. We will take care of the sweet details.</p>
+        <div class="bbx-chips" role="group" aria-label="Choose an occasion">
+          <button type="button" class="bbx-chip" onclick="openCakeDesigner('Birthday Surprise')">Birthday</button>
+          <button type="button" class="bbx-chip" onclick="openCakeDesigner('Anniversary')">Anniversary</button>
+          <button type="button" class="bbx-chip" onclick="openCakeDesigner('Bridal Shower')">Bridal Shower</button>
+          <button type="button" class="bbx-chip" onclick="openCakeDesigner('Baby Shower')">Baby Shower</button>
+        </div>
+      </div>
+      <div class="bbx-cake-card">
+        <h3>Design your cake</h3>
+        <ul>
+          <li><span>Flavours</span><b>Chocolate, Vanilla, Red Velvet &amp; more</b></li>
+          <li><span>Sizes</span><b>1 lb to 4 lb</b></li>
+          <li><span>Theme colours</span><b>Pink, red, pastel, blue &amp; custom</b></li>
+          <li><span>Message</span><b>Written on your cake</b></li>
+        </ul>
+        <button type="button" class="bbx-btn" onclick="openCakeDesigner()">Start my cake request <span>→</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-story bb-story" aria-labelledby="bb-story-title">
+    <div class="bb-phone"><video data-play-visible autoplay muted loop playsinline preload="auto" poster="assets/videos/our-story-poster.jpg" aria-label="Baker and Bites behind the scenes"><source src="assets/videos/our-story.mp4" type="video/mp4"></video><span class="bb-chip c1">Baked fresh daily</span><span class="bb-chip c2">♡ Made with love</span><span class="bb-chip c3">Made to celebrate</span></div>
+    <div class="story-copy">
+      <span class="section-eyebrow">BAKED WITH LOVE, SHARED WITH JOY</span>
+      <h2 id="bb-story-title">Our <em>Journey</em></h2>
+      <p>Every lovely bakery begins with a simple idea: make something delicious and make someone's day brighter. Our journey is built on fresh ingredients, careful hands and a passion for creating treats worth sharing.</p>
+      <div class="bb-timeline"><div class="bb-tl"><b class="bb-img-tl"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300&auto=format&fit=crop&q=80" alt="The first cake" loading="lazy"></b><span><strong>The first cake</strong>A small kitchen and a big dream.</span></div><div class="bb-tl"><b class="bb-img-tl"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=300&auto=format&fit=crop&q=80" alt="Loaf, cookie and coffee" loading="lazy"></b><span><strong>Every loaf, cookie &amp; coffee</strong>The same promise, a little more care in every bite.</span></div><div class="bb-tl"><b class="bb-img-tl"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=300&auto=format&fit=crop&q=80" alt="Shared with you" loading="lazy"></b><span><strong>Shared with you</strong>Your celebrations are now part of our story.</span></div></div>
+      <a href="about.html" class="home-primary-btn">Read our story <span>→</span></a>
+    </div></section>
+
+  <section class="bbx-stats" aria-label="Baker and Bites in numbers">
+    <div class="bbx-stats-inner">
+      <div class="bbx-stat" data-bbx-reveal><strong><span class="bbx-count" data-bbx-treats data-count="80">80</span><sup>+</sup></strong><span>Treats on our menu</span></div>
+      <div class="bbx-stat" data-bbx-reveal><strong><span class="bbx-count" data-bbx-categories data-count="7">7</span></strong><span>Bakery categories</span></div>
+      <div class="bbx-stat" data-bbx-reveal><strong><span class="bbx-count" data-count="4">4</span></strong><span>Delivery slots daily</span></div>
+      <div class="bbx-stat" data-bbx-reveal><strong><span class="bbx-count" data-count="100" data-suffix="%">100%</span></strong><span>Freshly baked</span></div>
+    </div>
+  </section>
+
+  <section class="bbx-section" aria-labelledby="bbx-love-title">
+    <div class="bbx-head"><span class="bbx-eyebrow">SWEET WORDS</span><h2 id="bbx-love-title">Loved by our <em>customers.</em></h2></div>
+    <div class="bbx-slider" id="bbx-slider" data-bbx-reveal>
+      <div class="bbx-slides">
+        <figure class="bbx-slide active" style="margin:0"><div class="bbx-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>The cake was soft, beautifully decorated and tasted even better than it looked. Everyone at the party asked where it was from!</blockquote><figcaption class="bbx-person"><span class="bbx-avatar">A</span><span><strong>Ayesha K.</strong><small>Birthday cake order</small></span></figcaption></figure>
+        <figure class="bbx-slide" style="margin:0"><div class="bbx-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Fresh bread and a lovely cup of coffee. It already feels like our little weekend ritual.</blockquote><figcaption class="bbx-person"><span class="bbx-avatar">S</span><span><strong>Sana R.</strong><small>Regular customer</small></span></figcaption></figure>
+        <figure class="bbx-slide" style="margin:0"><div class="bbx-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Ordering was so easy, and the cupcakes arrived right on time. Fluffy, creamy and gone in minutes.</blockquote><figcaption class="bbx-person"><span class="bbx-avatar">M</span><span><strong>Mariam A.</strong><small>Cupcake box</small></span></figcaption></figure>
+      </div>
+      <div class="bbx-controls">
+        <button type="button" class="bbx-arrow bbx-prev" aria-label="Previous review">←</button>
+        <div class="bbx-dots"><button type="button" class="bbx-dot active" aria-label="Review 1"></button><button type="button" class="bbx-dot" aria-label="Review 2"></button><button type="button" class="bbx-dot" aria-label="Review 3"></button></div>
+        <button type="button" class="bbx-arrow bbx-next" aria-label="Next review">→</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bbl-band">
+    <div class="bbl-band-in">
+      <div><span class="k">FRESH EVERY MORNING</span><h2>Baked at dawn, <em>on your table by noon.</em></h2><p>Our bakers start before sunrise so every loaf, cake and pastry reaches you soft, warm and full of flavour. No shortcuts, only quality ingredients and patient hands.</p><a class="bbl-btn" href="cakes.html">Explore the menu</a></div>
+      <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800&auto=format&fit=crop&q=80" alt="Freshly baked treats" loading="lazy">
+    </div>
+  </section>
+
+  <section class="bbl-section">
+    <div class="bbl-head"><span>QUICK LINKS</span><h2>Looking for <em>something else?</em></h2></div>
+    <div class="bbl-pills" style="justify-content:center"><a href="cupcakes.html">Cupcakes</a><a href="cookies.html">Cookies</a><a href="donuts.html">Donuts</a><a href="bakery-items.html">Bakery Items</a><a href="merch.html">Merchandise</a><a href="contact.html">Contact us</a></div>
+  </section>
+
+  <section class="home-quote"><span class="quote-mark">“</span><p>There is always room for something<br><em>sweet and special.</em></p><a href="feedback.html">Read what customers say →</a></section>
+
+  
+
+  <section class="home-cta"><div><span class="section-eyebrow">YOUR NEXT SWEET MOMENT</span><h2>Something lovely is<br>waiting for you.</h2><p>Pick your favourite and let us take care of the delicious part.</p></div><a href="cakes.html" class="home-light-btn">Order something sweet <span>→</span></a></section>
+</main>
+
+<footer><div class="footer-content">
+<div class="footer-column"><img class="footer-logo" src="assets/images/brand-logo.jpeg" alt="Baker and Bites logo"><h3>Baker &amp; Bites</h3><p>Baking happiness, one crumb at a time.<br>Freshly baked treats made with love.</p></div>
+<div class="footer-column"><h3>Quick Links</h3><a href="index.html">Home</a><a href="cakes.html">Menu</a><a href="merch.html">Merchandise Collection</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="feedback.html">Share Feedback</a></div>
+<div class="footer-column"><h3>Our Categories</h3><a href="cakes.html">Cakes</a><a href="bread.html">Bread</a><a href="coffee.html">Coffee</a><a href="cookies.html">Cookies</a><a href="pastries.html">Pastries</a><a href="namkeen.html">Nimko &amp; Namkeen</a><a href="bakery-items.html">Bakery Items</a></div>
+<div class="footer-column"><h3>Follow Our Sweet Moments</h3><p>Little treats, lovely moments. Follow us for bakery updates!</p><div class="social-links"><a class="social-icon facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.3V13h2.8v8z"/></svg></a><a class="social-icon instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.8" r="1" class="fill-dot"/></svg></a><a class="social-icon tiktok" href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.1a3.3 3.3 0 1 1-2.8-3.3V8a6.2 6.2 0 1 0 6.2 6.1V8.7a8.2 8.2 0 0 0 3.3.7V6.2A5 5 0 0 1 14 3z"/></svg></a></div></div>
+</div><div class="footer-bottom">© 2026 Baker &amp; Bites. All Rights Reserved.</div></footer>
+<div class="site-ticker"><div class="ticker-track"><span>Open daily · 10:00 AM – 10:00 PM</span><span>Home delivery available</span><span>Cash on Delivery</span><span>Freshly baked happiness, every day</span><span>Open daily · 10:00 AM – 10:00 PM</span><span>Home delivery available</span><span>Cash on Delivery</span><span>Made with love at Baker &amp; Bites</span></div></div>
+
+
+
+
+<div class="modal" id="quick-view-modal" onclick="if(event.target===this)closeQuickView()"><div class="modal-content"><div class="modal-header"><h2 id="quick-view-title">Sweet Treat</h2><button aria-label="Close" onclick="closeQuickView()">×</button></div><img alt="Product preview" class="quick-view-image" id="quick-view-image" src=""><p id="quick-view-description"></p><p class="quick-view-price" id="quick-view-price"></p><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="feature-btn" id="quick-view-add">Add to Cart</button><button class="feature-btn" id="quick-view-wish">♡ Save Favourite</button></div></div></div>
+<div class="modal" id="cake-designer-modal" onclick="if(event.target===this)closeCakeDesigner()"><div class="modal-content"><div class="modal-header"><h2>Design Your Cake</h2><button aria-label="Close" onclick="closeCakeDesigner()">×</button></div><p>Share your idea and save your custom cake request.</p><form id="cake-designer-form" onsubmit="submitCakeDesign(event)"><div class="designer-grid"><div><label for="design-name">Your Name</label><input id="design-name" placeholder="Full name" required></div><div><label for="design-phone">Phone Number</label><input id="design-phone" placeholder="03xx xxxxxxx" required type="tel"></div><div><label for="design-type">Occasion</label><select id="design-type"><option>Custom Cake</option><option>Birthday Surprise</option><option>Anniversary</option><option>Graduation</option><option>Other Celebration</option></select></div><div><label for="design-flavour">Cake Flavour</label><select id="design-flavour"><option>Chocolate</option><option>Vanilla</option><option>Red Velvet</option><option>Strawberry</option><option>Black Forest</option><option>Oreo</option></select></div><div><label for="design-size">Cake Size</label><select id="design-size"><option>1 lb</option><option>2 lb</option><option>3 lb</option><option>4 lb</option><option>Custom size</option></select></div><div><label for="design-colour">Theme Colour</label><select id="design-colour"><option>Baby Pink &amp; Cream</option><option>Cherry Red &amp; White</option><option>Pastel Rainbow</option><option>Chocolate Brown</option><option>Blue &amp; White</option><option>Custom colours</option></select></div><div class="full"><label for="design-message">Message on Cake</label><input id="design-message" placeholder="e.g. Happy Birthday Ayesha!"></div><div class="full"><label for="design-notes">Extra Details / Delivery Date</label><textarea id="design-notes" placeholder="Decoration idea, date, delivery notes..." rows="3"></textarea></div></div><button class="submit-btn" type="submit">Save Cake Request</button></form></div></div>
+<div class="cart-panel" id="wishlist-panel"><div class="cart-header"><h2>♡ My Favourites</h2><button class="close-cart" onclick="closeWishlist()">×</button></div><div id="wishlist-items"><p>No favourites saved yet.</p></div></div>
+<div class="cart-panel" id="cart-panel"><div class="cart-header"><h2>Your Cart</h2><button class="close-cart" onclick="closeCart()">×</button></div><div id="cart-items"><p>Your cart is empty.</p></div><div class="cart-total"><span>Total:</span><span id="cart-total">Rs. 0</span></div><button class="submit-btn" onclick="openOrderModal()">Proceed to Order</button></div>
+<div class="modal" id="order-modal"><div class="modal-content"><div class="modal-header"><h2>Order Details</h2><button aria-label="Close" onclick="closeOrderModal()">×</button></div><form class="order-form" onsubmit="placeOrder(event)"><input id="customer-name" placeholder="Full Name" required type="text"><input id="customer-phone" placeholder="Phone Number" required type="tel"><input id="customer-address" placeholder="Complete Delivery Address" required type="text"><input id="customer-city" placeholder="City" required type="text"><label for="delivery-time">Preferred Delivery Time</label><select id="delivery-time" required><option value="">Select Delivery Time</option><option>10 AM - 12 PM</option><option>12 PM - 3 PM</option><option>3 PM - 6 PM</option><option>6 PM - 9 PM</option></select><label for="payment-method">Payment Method</label><select id="payment-method" required><option value="">Select Payment Method</option><option>Cash on Delivery</option></select><textarea id="order-instructions" placeholder="Additional Instructions (Optional)"></textarea><button class="submit-btn" type="submit">Place Order</button></form></div></div>
+<button aria-label="Back to top" class="back-to-top" id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
+<script src="assets/js/catalog.js?v=3"></script><script src="assets/js/app.js?v=3"></script><script src="assets/js/scroll.js?v=3"></script><script src="assets/js/home-extras.js?v=3"></script>
+
+<script>
+
+</script>
+<script src="assets/js/bb-extras.js?v=3"></script>
+<script src="assets/js/bb-upgrade.js?v=1"></script>
+<script src="assets/js/bb-motion.js?v=1"></script>
+<script src="assets/js/bb-nav.js?v=1"></script>
+</body>
+</html>

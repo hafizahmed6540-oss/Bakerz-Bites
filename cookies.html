@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fffaf5"><title>Cookies & Crumbly Joy | Baker &amp; Bites</title><link rel="stylesheet" href="assets/css/style.css?v=3"><link rel="stylesheet" href="assets/css/bb-upgrade.css?v=1">
+<link rel="stylesheet" href="assets/css/bb-motion.css?v=1">
+<link rel="stylesheet" href="assets/css/bb-responsive.css?v=3">
+</head><body><header class="navbar">
+<a class="logo" href="index.html"><img class="brand-logo" src="assets/images/brand-logo.jpeg" alt="Baker and Bites logo"><span class="brand-wordmark">Baker <span>&amp;</span> Bites</span></a>
+<nav class="nav-links" aria-label="Main navigation"><a href="index.html" class="">Home</a>
+<div class="menu-dropdown"><a class="menu-trigger" href="cakes.html" aria-haspopup="true" aria-expanded="false">Menu <span class="menu-caret" aria-hidden="true">⌄</span></a><div class="menu-dropdown-content" role="menu">
+<a role="menuitem" href="cakes.html">Cakes</a><a role="menuitem" href="bread.html">Bread</a><a role="menuitem" href="cupcakes.html">Cupcakes</a><a role="menuitem" href="cookies.html" class="active">Cookies</a><a role="menuitem" href="donuts.html">Donuts</a><a role="menuitem" href="pastries.html">Pastries</a><a role="menuitem" href="namkeen.html">Nimko &amp; Namkeen</a><a role="menuitem" href="bakery-items.html">Bakery Items</a><a role="menuitem" href="coffee.html">Coffee</a></div></div>
+<a href="merch.html">Merchandise</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="feedback.html" class="">Reviews</a></nav>
+<div class="nav-tools"><button class="wishlist-nav" onclick="openWishlist()">♡ Saved (<span id="wishlist-count">0</span>)</button><button class="cart-button" onclick="openCart()">Cart (<span id="cart-count">0</span>)</button></div></header><main><section class="section product-section" id="cookies"><div class="section-heading"><span class="section-eyebrow">BAKED WITH LOVE</span><h2>Cookies & Crumbly Joy</h2><p>Small-batch cookies with golden edges and lovely centres.</p></div><div class="product-grid"><article class="product-card " data-category="cookies"><button class="product-wishlist" type="button" aria-label="Save Classic Choc Chip" title="Save to wishlist" onclick="saveFavourite('Classic Choc Chip',250)">♡</button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYcR7q-mL8kZ8b9coBK8rZ17SvGwkCkv2oxighGA2yig&s=10" alt="Classic Choc Chip"><div class="product-info"><h3>Classic Choc Chip</h3><p>Buttery cookie loaded with chocolate chips.</p><div class="product-bottom"><span class="price">Rs. 250</span><button class="add-btn"  onclick="addToCart('Classic Choc Chip',250)">Add to cart</button></div></div></article><article class="product-card " data-category="cookies"><button class="product-wishlist" type="button" aria-label="Save Double Chocolate" title="Save to wishlist" onclick="saveFavourite('Double Chocolate',280)">♡</button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeYVoCnZaR_awV-rbOqlagOct14wUoryS7mtrYW9bxlA&s=10" alt="Double Chocolate"><div class="product-info"><h3>Double Chocolate</h3><p>Rich cocoa cookie with dark chocolate chunks.</p><div class="product-bottom"><span class="price">Rs. 280</span><button class="add-btn"  onclick="addToCart('Double Chocolate',280)">Add to cart</button></div></div></article><article class="product-card " data-category="cookies"><button class="product-wishlist" type="button" aria-label="Save Red Velvet Cookie" title="Save to wishlist" onclick="saveFavourite('Red Velvet Cookie',280)">♡</button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVwaXoCsgPU-ezMIPyEXnxZu7iB2bxZK-9YhTLXsRkcw&s=10" alt="Red Velvet Cookie"><div class="product-info"><h3>Red Velvet Cookie</h3><p>Soft red velvet cookie with white chocolate.</p><div class="product-bottom"><span class="price">Rs. 280</span><button class="add-btn"  onclick="addToCart('Red Velvet Cookie',280)">Add to cart</button></div></div></article><article class="product-card " data-category="cookies"><button class="product-wishlist" type="button" aria-label="Save Oatmeal Raisin" title="Save to wishlist" onclick="saveFavourite('Oatmeal Raisin',230)">♡</button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoZGj27IsChlHMK_H35ubcGt1E1SKYjb3vvE6EFCX3Cw&s=10"><div class="product-info"><h3>Oatmeal Raisin</h3><p>Chewy oats, cinnamon and sweet raisins.</p><div class="product-bottom"><span class="price">Rs. 230</span><button class="add-btn"  onclick="addToCart('Oatmeal Raisin',230)">Add to cart</button></div></div></article><article class="product-card is-out" data-category="cookies"><button class="product-wishlist" type="button" aria-label="Save Peanut Butter Cookie" title="Save to wishlist" onclick="saveFavourite('Peanut Butter Cookie',250)">♡</button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsTIb_g-xWTnXjj6768h3YW4Ai9l3n730dsAqcNAGFXQ&s=10" alt="Peanut Butter Cookie"><div class="product-info"><h3>Peanut Butter Cookie</h3><p>A nutty, tender cookie with a soft centre.</p><div class="product-bottom"><span class="price">Rs. 250</span><button class="add-btn" disabled onclick="addToCart('Peanut Butter Cookie',250)">Out of stock</button></div></div><span class="out-stock">SOLD OUT</span></article><article class="product-card " data-category="cookies"><button class="product-wishlist" type="button" aria-label="Save White Choc Macadamia" title="Save to wishlist" onclick="saveFavourite('White Choc Macadamia',330)">♡</button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvvbPm9I5Vl4tcvuLlQBAGOuZDX7dUfUo1TzYdofjkNg&s=10" alt="White Choc Macadamia"><div class="product-info"><h3>White Choc Macadamia</h3><p>Creamy white chocolate and crunchy macadamia.</p><div class="product-bottom"><span class="price">Rs. 330</span><button class="add-btn"  onclick="addToCart('White Choc Macadamia',330)">Add to cart</button></div></div></article><article class="product-card " data-category="cookies"><button class="product-wishlist" type="button" aria-label="Save Lotus Biscoff Cookie" title="Save to wishlist" onclick="saveFavourite('Lotus Biscoff Cookie',300)">♡</button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNmC2dEqifXIp26sHGEkau5w7wjKSJ-TcdwP5Qft9dxQ&s=10" alt="Lotus Biscoff Cookie"><div class="product-info"><h3>Lotus Biscoff Cookie</h3><p>Caramelised biscuit flavour in every bite.</p><div class="product-bottom"><span class="price">Rs. 300</span><button class="add-btn"  onclick="addToCart('Lotus Biscoff Cookie',300)">Add to cart</button></div></div></article><article class="product-card " data-category="cookies"><button class="product-wishlist" type="button" aria-label="Save Brownie Cookie" title="Save to wishlist" onclick="saveFavourite('Brownie Cookie',320)">♡</button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh6cZLnzt-Xj5HQHWaxuRNmop91mCi1eGcv38g-3a77w&s=10" alt="Brownie Cookie"><div class="product-info"><h3>Brownie Cookie</h3><p>A fudgy brownie-cookie hybrid.</p><div class="product-bottom"><span class="price">Rs. 320</span><button class="add-btn"  onclick="addToCart('Brownie Cookie',320)">Add to cart</button></div></div></article><article class="product-card " data-category="cookies"><button class="product-wishlist" type="button" aria-label="Save Coconut Macaroon" title="Save to wishlist" onclick="saveFavourite('Coconut Macaroon',240)">♡</button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT57jLDdbRQF87sKeZxVIn73UYDUahwHjv-ZBn4dIuYpg&s=10" alt="Coconut Macaroon"><div class="product-info"><h3>Coconut Macaroon</h3><p>Golden coconut cookie with a chewy middle.</p><div class="product-bottom"><span class="price">Rs. 240</span><button class="add-btn"  onclick="addToCart('Coconut Macaroon',240)">Add to cart</button></div></div></article><article class="product-card " data-category="cookies"><button class="product-wishlist" type="button" aria-label="Save Almond Shortbread" title="Save to wishlist" onclick="saveFavourite('Almond Shortbread',260)">♡</button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfr3OazubWvYElGa-t_GhXTfpQmSdM-Vx7nHpwOyXd5g&s=10" alt="Almond Shortbread"><div class="product-info"><h3>Almond Shortbread</h3><p>Delicate buttery shortbread with almond.</p><div class="product-bottom"><span class="price">Rs. 260</span><button class="add-btn"  onclick="addToCart('Almond Shortbread',260)">Add to cart</button></div></div></article><article class="product-card " data-category="cookies"><button class="product-wishlist" type="button" aria-label="Save S&#x27;mores Cookie" title="Save to wishlist" onclick="saveFavourite('S&#x27;mores Cookie',330)">♡</button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPUjDpjWgRUKeQgHiPnL1eH4OwD0QnTmCMkG8p3A6vTQ&s=10" alt="S&#x27;mores Cookie"><div class="product-info"><h3>S&#x27;mores Cookie</h3><p>Chocolate cookie with toasted marshmallow.</p><div class="product-bottom"><span class="price">Rs. 330</span><button class="add-btn"  onclick="addToCart('S&#x27;mores Cookie',330)">Add to cart</button></div></div></article></div></section>
+<section class="bbl-section"><div class="bbl-head"><span>WHY YOU WILL LOVE IT</span><h2>Why choose our <em>Cookies?</em></h2><p>Small details that make every bite feel special.</p></div><div class="bbl-grid"><article class="bbl-card"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&auto=format&fit=crop&q=80" alt="Baked fresh daily" loading="lazy"><div><h3>Baked fresh daily</h3><p>Every batch of our cookies is made in small batches so it reaches you at its best.</p></div></article><article class="bbl-card"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=800&auto=format&fit=crop&q=80" alt="Quality ingredients" loading="lazy"><div><h3>Quality ingredients</h3><p>Real butter, fresh cream and carefully chosen ingredients, never shortcuts.</p></div></article><article class="bbl-card"><img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=800&auto=format&fit=crop&q=80" alt="Delivered with care" loading="lazy"><div><h3>Delivered with care</h3><p>Pick a delivery slot that suits you and pay cash on delivery.</p></div></article></div></section>
+<section class="bbl-band"><div class="bbl-band-in"><div><span class="k">NEED SOMETHING SPECIAL?</span><h2>Planning a <em>celebration?</em></h2><p>Tell us the occasion, quantity and delivery date and we will help you pick the perfect cookies for your guests. Call us or send a message and we will take care of the rest.</p><a class="bbl-btn" href="contact.html">Talk to us</a></div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYcR7q-mL8kZ8b9coBK8rZ17SvGwkCkv2oxighGA2yig&s=10" alt="Cookies" loading="lazy"></div></section>
+<section class="bbl-section"><div class="bbl-head"><span>KEEP EXPLORING</span><h2>More from our <em>bakery.</em></h2></div><div class="bbl-grid"><a class="bbl-card" href="cakes.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDHak4J_PtA_sRVw9wV5-61z_ikKdX4OK115_JDEXa_Q&s=10" alt="Cakes" loading="lazy"><div><h3>Cakes</h3><p>Fresh, tasty and made with love.</p><b>Shop now →</b></div></a><a class="bbl-card" href="bread.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREk8XrBR3mQ9qcH8Yb6XcxREsACupsSZ8DygMlSQDzCg&s=10" alt="Bread" loading="lazy"><div><h3>Bread</h3><p>Fresh, tasty and made with love.</p><b>Shop now →</b></div></a><a class="bbl-card" href="cupcakes.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxXfCwkuN0I2ObVnRASNkybjdtbULu4muXQIKQ22hLYg&s=10" alt="Cupcakes" loading="lazy"><div><h3>Cupcakes</h3><p>Fresh, tasty and made with love.</p><b>Shop now →</b></div></a></div></section>
+</main><footer><div class="footer-content">
+<div class="footer-column"><img class="footer-logo" src="assets/images/brand-logo.jpeg" alt="Baker and Bites logo"><h3>Baker &amp; Bites</h3><p>Baking happiness, one crumb at a time.<br>Freshly baked treats made with love.</p></div>
+<div class="footer-column"><h3>Quick Links</h3><a href="index.html">Home</a><a href="cakes.html">Menu</a><a href="merch.html">Merchandise Collection</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="feedback.html">Share Feedback</a></div>
+<div class="footer-column"><h3>Our Categories</h3><a href="cakes.html">Cakes</a><a href="bread.html">Bread</a><a href="coffee.html">Coffee</a><a href="cookies.html">Cookies</a><a href="pastries.html">Pastries</a><a href="namkeen.html">Nimko &amp; Namkeen</a><a href="bakery-items.html">Bakery Items</a></div>
+<div class="footer-column"><h3>Follow Our Sweet Moments</h3><p>Little treats, lovely moments. Follow us for bakery updates!</p><div class="social-links"><a class="social-icon facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.3V13h2.8v8z"/></svg></a><a class="social-icon instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.8" r="1" class="fill-dot"/></svg></a><a class="social-icon tiktok" href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.1a3.3 3.3 0 1 1-2.8-3.3V8a6.2 6.2 0 1 0 6.2 6.1V8.7a8.2 8.2 0 0 0 3.3.7V6.2A5 5 0 0 1 14 3z"/></svg></a></div></div>
+</div>
+<div class="footer-bottom">© 2026 Baker &amp; Bites. All Rights Reserved.</div>
+</footer>
+<div class="site-ticker">
+<div class="ticker-track"><span>Open daily · 10:00 AM – 10:00 PM</span><span>Home delivery available</span><span>Cash on Delivery</span><span>Freshly baked happiness, every day</span><span>Open daily · 10:00 AM – 10:00 PM</span><span>Home delivery available</span><span>Cash on Delivery</span><span>Made with love at Baker &amp; Bites</span></div>
+</div>
+<div class="cart-panel" id="wishlist-panel">
+<div class="cart-header">
+<h2>♡ My Favourites</h2>
+<button class="close-cart" onclick="closeWishlist()">×</button>
+</div>
+<div id="wishlist-items">
+<p>No favourites saved yet.</p>
+</div>
+</div>
+<div class="cart-panel" id="cart-panel">
+<div class="cart-header">
+<h2>Your Cart</h2>
+<button class="close-cart" onclick="closeCart()">×</button>
+</div>
+<div id="cart-items">
+<p>Your cart is empty.</p>
+</div>
+<div class="cart-total">
+<span>Total:</span>
+<span id="cart-total">Rs. 0</span>
+</div>
+<button class="submit-btn" onclick="openOrderModal()">Proceed to Order</button>
+</div>
+<div class="modal" id="order-modal">
+<div class="modal-content">
+<div class="modal-header">
+<h2>Order Details</h2>
+<button onclick="closeOrderModal()">×</button>
+</div>
+<form class="order-form" onsubmit="placeOrder(event)">
+<input id="customer-name" placeholder="Full Name" required>
+<input id="customer-phone" placeholder="Phone Number" required type="tel">
+<input id="customer-address" placeholder="Complete Delivery Address" required>
+<input id="customer-city" placeholder="City" required>
+<label for="delivery-time">Preferred Delivery Time</label>
+<select id="delivery-time" required>
+<option value="">Select Delivery Time</option>
+<option>10 AM - 12 PM</option>
+<option>12 PM - 3 PM</option>
+<option>3 PM - 6 PM</option>
+<option>6 PM - 9 PM</option>
+</select>
+<label for="payment-method">Payment Method</label>
+<select id="payment-method" required>
+<option value="">Select Payment Method</option>
+<option>Cash on Delivery</option>
+</select>
+<textarea id="order-instructions" placeholder="Additional Instructions (Optional)"></textarea>
+<button class="submit-btn" type="submit">Confirm Order</button>
+</form>
+</div>
+</div>
+<button class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script src="assets/js/catalog.js?v=3">
+</script>
+<script src="assets/js/app.js?v=3">
+</script>
+<script src="assets/js/scroll.js?v=3">
+</script>
+<script src="assets/js/bb-extras.js?v=3"></script>
+<script src="assets/js/bb-upgrade.js?v=1"></script>
+<script src="assets/js/bb-motion.js?v=1"></script>
+<script src="assets/js/bb-nav.js?v=1"></script>
+</body>
+</html>

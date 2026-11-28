@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shop Baker & Bites branded baking accessories, mugs, caps and aesthetic gift packaging.">
+<title>Merchandise | Baker &amp; Bites</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=3">
+<link rel="stylesheet" href="assets/css/bb-upgrade.css?v=1">
+<link rel="stylesheet" href="assets/css/bb-motion.css?v=1">
+<link rel="stylesheet" href="assets/css/bb-responsive.css?v=3">
+</head>
+<body class="merch-page">
+<header class="navbar">
+<a class="logo" href="index.html"><img class="brand-logo" src="assets/images/brand-logo.jpeg" alt="Baker and Bites logo"><span class="brand-wordmark">Baker <span>&amp;</span> Bites</span></a>
+<nav class="nav-links" aria-label="Main navigation"><a href="index.html" class="active">Home</a>
+<div class="menu-dropdown"><a class="menu-trigger" href="cakes.html" aria-haspopup="true" aria-expanded="false">Menu <span class="menu-caret" aria-hidden="true">⌄</span></a><div class="menu-dropdown-content" role="menu">
+<a role="menuitem" href="cakes.html">Cakes</a><a role="menuitem" href="bread.html">Bread</a><a role="menuitem" href="cupcakes.html">Cupcakes</a><a role="menuitem" href="cookies.html">Cookies</a><a role="menuitem" href="donuts.html">Donuts</a><a role="menuitem" href="pastries.html">Pastries</a><a role="menuitem" href="namkeen.html">Nimko &amp; Namkeen</a><a role="menuitem" href="bakery-items.html">Bakery Items</a><a role="menuitem" href="coffee.html">Coffee</a></div></div>
+<a href="merch.html" class="active">Merchandise</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="feedback.html" class="">Reviews</a></nav>
+<div class="nav-tools"><button class="wishlist-nav" onclick="openWishlist()">♡ Saved (<span id="wishlist-count">0</span>)</button><button class="cart-button" onclick="openCart()">Cart (<span id="cart-count">0</span>)</button></div></header>
+<main>
+<section class="merch-hero">
+  <div class="merch-hero-copy"><span class="section-eyebrow">THE BAKER &amp; BITES EDIT</span>
+  <h1>Little things.<br><em>Lovely baking.</em></h1>
+  <p>Bring a little piece of Baker &amp; Bites into your kitchen with our branded accessories, baking essentials and thoughtfully packed gifts.</p>
+  <a class="home-primary-btn" href="#merch-shop">Shop the collection <span>→</span></a></div>
+  <div class="merch-hero-video-wrap"><video class="merch-hero-video" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-label="Baker and Bites bakery video"><source src="assets/videos/hero-slow.mp4" type="video/mp4"></video><div class="merch-video-caption">BAKED WITH LOVE · MADE TO KEEP</div></div>
+</section>
+<div class="bbm-ribbon" aria-label="What we offer"><div class="bbm-ribbon-track"><span>Logo caps</span><b aria-hidden="true">&#10022;</b><span>Coffee mugs</span><b aria-hidden="true">&#10022;</b><span>Baking gloves</span><b aria-hidden="true">&#10022;</b><span>Tool sets</span><b aria-hidden="true">&#10022;</b><span>Measuring cups</span><b aria-hidden="true">&#10022;</b><span>Gift boxes</span><b aria-hidden="true">&#10022;</b><span>Logo caps</span><b aria-hidden="true">&#10022;</b><span>Coffee mugs</span><b aria-hidden="true">&#10022;</b><span>Baking gloves</span><b aria-hidden="true">&#10022;</b><span>Tool sets</span><b aria-hidden="true">&#10022;</b><span>Measuring cups</span><b aria-hidden="true">&#10022;</b><span>Gift boxes</span><b aria-hidden="true">&#10022;</b><span>Logo caps</span><b aria-hidden="true">&#10022;</b><span>Coffee mugs</span><b aria-hidden="true">&#10022;</b><span>Baking gloves</span><b aria-hidden="true">&#10022;</b><span>Tool sets</span><b aria-hidden="true">&#10022;</b><span>Measuring cups</span><b aria-hidden="true">&#10022;</b><span>Gift boxes</span><b aria-hidden="true">&#10022;</b><span>Logo caps</span><b aria-hidden="true">&#10022;</b><span>Coffee mugs</span><b aria-hidden="true">&#10022;</b><span>Baking gloves</span><b aria-hidden="true">&#10022;</b><span>Tool sets</span><b aria-hidden="true">&#10022;</b><span>Measuring cups</span><b aria-hidden="true">&#10022;</b><span>Gift boxes</span><b aria-hidden="true">&#10022;</b></div></div>
+<section class="section product-section merch-shop" id="merch-shop">
+  <div class="section-heading"><span class="section-eyebrow">SHOP OUR SIGNATURE MERCHANDISE</span><h2>Our <span>Merchandise</span></h2><p>Everyday favourites and baking essentials, finished with the Baker &amp; Bites touch.</p></div>
+  <div class="bbm-chips" role="group" aria-label="Filter merchandise"><button type="button" class="bbm-chip on" data-filter="all">All</button><button type="button" class="bbm-chip" data-filter="everyday">Everyday</button><button type="button" class="bbm-chip" data-filter="baking">Baking</button><button type="button" class="bbm-chip" data-filter="gifts">Gifts</button></div>
+  <div class="product-grid merch-grid"><article class="product-card merch-card" data-category="merch" data-group="everyday">
+      <div class="merch-image-wrap"><img src="cap.png" alt="Baker &amp; Bites Logo Cap" loading="lazy"><span class="merch-brand-stamp">B&amp;B</span></div>
+      <div class="product-info"><span class="merch-label">BAKER &amp; BITES EXCLUSIVE</span><h3>Baker &amp; Bites Logo Cap</h3><p>A soft everyday cap finished with our signature bakery logo.</p>
+      <div class="product-bottom"><span class="price">Rs. 1,250</span><button class="add-btn" onclick="addToCart('Baker &amp; Bites Logo Cap',1250)">Add to cart</button></div>
+      <button class="product-wishlist" aria-label="Save Baker &amp; Bites Logo Cap" onclick="saveFavourite('Baker &amp; Bites Logo Cap',1250)">♡</button></div></article><article class="product-card merch-card" data-category="merch" data-group="everyday">
+      <div class="merch-image-wrap"><img src="assets/images/mug.svg" alt="Baker &amp; Bites Coffee Mug" loading="lazy"><span class="merch-brand-stamp">B&amp;B</span></div>
+      <div class="product-info"><span class="merch-label">BAKER &amp; BITES EXCLUSIVE</span><h3>Baker &amp; Bites Coffee Mug</h3><p>A pretty ceramic mug for slow mornings and coffee breaks.</p>
+      <div class="product-bottom"><span class="price">Rs. 950</span><button class="add-btn" onclick="addToCart('Baker &amp; Bites Coffee Mug',950)">Add to cart</button></div>
+      <button class="product-wishlist" aria-label="Save Baker &amp; Bites Coffee Mug" onclick="saveFavourite('Baker &amp; Bites Coffee Mug',950)">♡</button></div></article><article class="product-card merch-card" data-category="merch" data-group="baking">
+      <div class="merch-image-wrap"><img src="gloves 2.png" alt="Baker &amp; Bites Baking Gloves" loading="lazy"><span class="merch-brand-stamp">B&amp;B</span></div>
+      <div class="product-info"><span class="merch-label">BAKER &amp; BITES EXCLUSIVE</span><h3>Baker &amp; Bites Baking Gloves</h3><p>Comfortable heat-resistant gloves for your baking moments.</p>
+      <div class="product-bottom"><span class="price">Rs. 1,100</span><button class="add-btn" onclick="addToCart('Baker &amp; Bites Baking Gloves',1100)">Add to cart</button></div>
+      <button class="product-wishlist" aria-label="Save Baker &amp; Bites Baking Gloves" onclick="saveFavourite('Baker &amp; Bites Baking Gloves',1100)">♡</button></div></article><article class="product-card merch-card" data-category="merch" data-group="baking">
+      <div class="merch-image-wrap"><img src="tool set.png" alt="Baker &amp; Bites Baking Tools Set" loading="lazy"><span class="merch-brand-stamp">B&amp;B</span></div>
+      <div class="product-info"><span class="merch-label">BAKER &amp; BITES EXCLUSIVE</span><h3>Baker &amp; Bites Baking Tools Set</h3><p>A curated starter set of handy tools for your home bakery.</p>
+      <div class="product-bottom"><span class="price">Rs. 2,450</span><button class="add-btn" onclick="addToCart('Baker &amp; Bites Baking Tools Set',2450)">Add to cart</button></div>
+      <button class="product-wishlist" aria-label="Save Baker &amp; Bites Baking Tools Set" onclick="saveFavourite('Baker &amp; Bites Baking Tools Set',2450)">♡</button></div></article><article class="product-card merch-card" data-category="merch" data-group="baking">
+      <div class="merch-image-wrap"><img src="cup mesurng.png" alt="Baker &amp; Bites Measuring Cups" loading="lazy"><span class="merch-brand-stamp">B&amp;B</span></div>
+      <div class="product-info"><span class="merch-label">BAKER &amp; BITES EXCLUSIVE</span><h3>Baker &amp; Bites Measuring Cups</h3><p>A neat measuring cup set for accurate, easy baking.</p>
+      <div class="product-bottom"><span class="price">Rs. 850</span><button class="add-btn" onclick="addToCart('Baker &amp; Bites Measuring Cups',850)">Add to cart</button></div>
+      <button class="product-wishlist" aria-label="Save Baker &amp; Bites Measuring Cups" onclick="saveFavourite('Baker &amp; Bites Measuring Cups',850)">♡</button></div></article><article class="product-card merch-card" data-category="merch" data-group="baking">
+      <div class="merch-image-wrap"><img src="spones.png" alt="Baker &amp; Bites Measuring Spoons" loading="lazy"><span class="merch-brand-stamp">B&amp;B</span></div>
+      <div class="product-info"><span class="merch-label">BAKER &amp; BITES EXCLUSIVE</span><h3>Baker &amp; Bites Measuring Spoons</h3><p>A matching spoon set for all your little recipe details.</p>
+      <div class="product-bottom"><span class="price">Rs. 650</span><button class="add-btn" onclick="addToCart('Baker &amp; Bites Measuring Spoons',650)">Add to cart</button></div>
+      <button class="product-wishlist" aria-label="Save Baker &amp; Bites Measuring Spoons" onclick="saveFavourite('Baker &amp; Bites Measuring Spoons',650)">♡</button></div></article><article class="product-card merch-card" data-category="merch" data-group="gifts">
+      <div class="merch-image-wrap"><img src="gift box.png" alt="Aesthetic Bakery Gift Box" loading="lazy"><span class="merch-brand-stamp">B&amp;B</span></div>
+      <div class="product-info"><span class="merch-label">BAKER &amp; BITES EXCLUSIVE</span><h3>Aesthetic Bakery Gift Box</h3><p>A beautiful branded gift box for sweet surprises and thoughtful gifting.</p>
+      <div class="product-bottom"><span class="price">Rs. 1,750</span><button class="add-btn" onclick="addToCart('Aesthetic Bakery Gift Box',1750)">Add to cart</button></div>
+      <button class="product-wishlist" aria-label="Save Aesthetic Bakery Gift Box" onclick="saveFavourite('Aesthetic Bakery Gift Box',1750)">♡</button></div></article><article class="product-card merch-card" data-category="merch" data-group="gifts">
+      <div class="merch-image-wrap"><img src="cupcakr box.png" alt="Baker &amp; Bites Cupcake Boxes — Pack of 3" loading="lazy"><span class="merch-brand-stamp">B&amp;B</span></div>
+      <div class="product-info"><span class="merch-label">BAKER &amp; BITES EXCLUSIVE</span><h3>Baker &amp; Bites Cupcake Boxes — Pack of 3</h3><p>Three elegant cupcake boxes, perfect for gifting and party favours.</p>
+      <div class="product-bottom"><span class="price">Rs. 550</span><button class="add-btn" onclick="addToCart('Baker &amp; Bites Cupcake Boxes — Pack of 3',550)">Add to cart</button></div>
+      <button class="product-wishlist" aria-label="Save Baker &amp; Bites Cupcake Boxes — Pack of 3" onclick="saveFavourite('Baker &amp; Bites Cupcake Boxes — Pack of 3',550)">♡</button></div></article></div>
+</section>
+</main>
+<footer><div class="footer-content">
+<div class="footer-column"><img class="footer-logo" src="assets/images/brand-logo.jpeg" alt="Baker and Bites logo"><h3>Baker &amp; Bites</h3><p>Baking happiness, one crumb at a time.<br>Freshly baked treats made with love.</p></div>
+<div class="footer-column"><h3>Quick Links</h3><a href="index.html">Home</a><a href="cakes.html">Menu</a><a href="merch.html">Merchandise Collection</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="feedback.html">Share Feedback</a></div>
+<div class="footer-column"><h3>Our Categories</h3><a href="cakes.html">Cakes</a><a href="bread.html">Bread</a><a href="coffee.html">Coffee</a><a href="cookies.html">Cookies</a><a href="pastries.html">Pastries</a><a href="namkeen.html">Nimko &amp; Namkeen</a><a href="bakery-items.html">Bakery Items</a></div>
+<div class="footer-column"><h3>Follow Our Sweet Moments</h3><p>Little treats, lovely moments. Follow us for bakery updates!</p><div class="social-links"><a class="social-icon facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.3V13h2.8v8z"/></svg></a><a class="social-icon instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.8" r="1" class="fill-dot"/></svg></a><a class="social-icon tiktok" href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.1a3.3 3.3 0 1 1-2.8-3.3V8a6.2 6.2 0 1 0 6.2 6.1V8.7a8.2 8.2 0 0 0 3.3.7V6.2A5 5 0 0 1 14 3z"/></svg></a></div></div>
+</div><div class="footer-bottom">© 2026 Baker &amp; Bites. All Rights Reserved.</div></footer>
+<div class="site-ticker"><div class="ticker-track"><span>Open daily · 10:00 AM – 10:00 PM</span><span>Home delivery available</span><span>Cash on Delivery</span><span>Freshly baked happiness, every day</span><span>Open daily · 10:00 AM – 10:00 PM</span><span>Home delivery available</span><span>Cash on Delivery</span><span>Made with love at Baker &amp; Bites</span></div></div>
+<div class="cart-panel" id="wishlist-panel"><div class="cart-header"><h2>♡ My Favourites</h2><button class="close-cart" onclick="closeWishlist()">×</button></div><div id="wishlist-items"><p>No favourites saved yet.</p></div></div>
+<div class="cart-panel" id="cart-panel"><div class="cart-header"><h2>Your Cart</h2><button class="close-cart" onclick="closeCart()">×</button></div><div id="cart-items"><p>Your cart is empty.</p></div><div class="cart-total"><span>Total:</span><span id="cart-total">Rs. 0</span></div><button class="submit-btn" onclick="openOrderModal()">Proceed to Order</button></div>
+<div class="modal" id="order-modal"><div class="modal-content"><div class="modal-header"><h2>Order Details</h2><button onclick="closeOrderModal()">×</button></div><form class="order-form" onsubmit="placeOrder(event)">
+<input id="customer-name" placeholder="Full Name" required><input id="customer-phone" placeholder="Phone Number" required type="tel"><input id="customer-address" placeholder="Complete Delivery Address" required><input id="customer-city" placeholder="City" required>
+<label for="delivery-time">Preferred Delivery Time</label><select id="delivery-time" required><option value="">Select Delivery Time</option><option>10 AM - 12 PM</option><option>12 PM - 3 PM</option><option>3 PM - 6 PM</option><option>6 PM - 9 PM</option></select>
+<label for="payment-method">Payment Method</label><select id="payment-method" required><option value="">Select Payment Method</option><option>Cash on Delivery</option></select><textarea id="order-instructions" placeholder="Additional Instructions (Optional)"></textarea><button class="submit-btn" type="submit">Confirm Order</button></form></div></div>
+
+<button class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script src="assets/js/catalog.js?v=3"></script><script src="assets/js/app.js?v=3"></script><script src="assets/js/scroll.js?v=3"></script>
+<script src="assets/js/bb-extras.js?v=3"></script>
+<script src="assets/js/bb-upgrade.js?v=1"></script>
+<script src="assets/js/bb-motion.js?v=1"></script>
+<script src="assets/js/bb-nav.js?v=1"></script>
+</body></html>
